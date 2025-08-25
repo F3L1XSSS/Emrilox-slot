@@ -1,0 +1,1 @@
+export const nextLevelCost = (lvl) => 10 + (lvl - 1) * 50;
