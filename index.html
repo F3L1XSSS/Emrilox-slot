@@ -1,12 +1,88 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Emrilox-slot</title>
+    <meta charset="utf-8" />
+
+    <!-- Mobile / safe areas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="content-language" content="en" />
+
+    <title>Emrilox — arcade slots, bonuses & guilds</title>
+    <meta name="description" content="Emrilox is a fast, arcade-style browser slot with daily bonuses, guilds, and leaderboards. Play free on mobile and desktop." />
+
+    <!-- Indexing -->
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <link rel="canonical" href="https://emrilox-slots.com/" />
+
+    <!-- Theming / PWA basics -->
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="application-name" content="Emrilox" />
+    <meta name="apple-mobile-web-app-title" content="Emrilox" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no,address=no,email=no" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#10b981" />
+    <meta name="msapplication-TileColor" content="#0b1220" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Social / Open Graph -->
+    <meta property="og:site_name" content="Emrilox" />
+    <meta property="og:title" content="Emrilox — arcade slots, bonuses & guilds" />
+    <meta property="og:description" content="Arcade-style browser slot with daily bonuses, guilds, and leaderboards. Free on mobile and desktop." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://emrilox-slots.com/" />
+   <meta property="og:image" content="https://emrilox-slots.com/og/cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Emrilox gameplay preview" />
+    <meta property="og:locale" content="en_US" />
+
+    <script>
+    if (!/^https?:/i.test(location.protocol)) {
+      // гарантированная синхронная загрузка до модульного кода
+      document.write('<script src="cordova.js"><\\/script>');
+    }
+    // общий промис, чтобы модуль мог дождаться deviceready
+    window.__deviceready = new Promise(function (resolve) {
+      if (!window.cordova) return resolve();                 // web: сразу готово
+      if (window.cordova.platformId) return resolve();       // уже готово
+      document.addEventListener('deviceready', resolve, { once: true });
+    });
+  </script>
+
+  
+  <!-- твой модульный вход -->
+  <script type="module" src="/src/main.jsx"></script>
+  
+    <!-- Structured Data: VideoGame -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "Emrilox",
+      "url": "https://emrilox-slots.com/",
+      "description": "Arcade-style browser slot with daily bonuses, guilds, and leaderboards.",
+      "applicationCategory": "Game",
+      "operatingSystem": "Web",
+      "inLanguage": "en-US",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+       "publisher": { "@type": "Organization", "name": "Emrilox", "url": "https://emrilox-slots.com/" },
+ "potentialAction": { "@type": "PlayAction", "target": { "@type": "EntryPoint", "urlTemplate": "https://emrilox-slots.com/" } }
+    }
+    </script>
   </head>
   <body>
+    <noscript>JavaScript is required to run this app.</noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
